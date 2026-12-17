@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-16T23:58:59Z",
-  "cache_bust": "20261216_235852",
+  "version": "2026-12-17T21:59:34Z",
+  "cache_bust": "20261217_215927",
   "manifest_urls": {
-    "tsv": "https://PuchiryuuVRC.github.io/VRC-XPostDisplay-Public/manifest.tsv?v=20261216_235852",
-    "json": "https://PuchiryuuVRC.github.io/VRC-XPostDisplay-Public/manifest.json?v=20261216_235852"
+    "tsv": "https://PuchiryuuVRC.github.io/VRC-XPostDisplay-Public/manifest.tsv?v=20261217_215927",
+    "json": "https://PuchiryuuVRC.github.io/VRC-XPostDisplay-Public/manifest.json?v=20261217_215927"
   },
   "vrchat_url_policy": {
     "manifest_url": "inspector",
@@ -68,9 +68,9 @@
   ],
   "cards": [
     {
-      "post_id": "2133330408259674374",
-      "author_id": "2114282938976407552",
-      "author_username": "haineko_ashcat",
+      "post_id": "2133619207619428379",
+      "author_id": "128567142",
+      "author_username": "haji_lemonade",
       "atlas_index": 0,
       "tile_index": 0,
       "x": 8,
@@ -79,7 +79,7 @@
       "height": 800
     },
     {
-      "post_id": "2133313723804852333",
+      "post_id": "2133616082053431381",
       "author_id": "2068105769145499648",
       "author_username": "yat0i_vrchat",
       "atlas_index": 0,
@@ -90,9 +90,9 @@
       "height": 800
     },
     {
-      "post_id": "2133245991306555609",
-      "author_id": "1983935646625624065",
-      "author_username": "tofu10f_vrc",
+      "post_id": "2133612377094705241",
+      "author_id": "2068105769145499648",
+      "author_username": "yat0i_vrchat",
       "atlas_index": 0,
       "tile_index": 2,
       "x": 1320,
@@ -101,9 +101,9 @@
       "height": 800
     },
     {
-      "post_id": "2133240961207779466",
-      "author_id": "1983935646625624065",
-      "author_username": "tofu10f_vrc",
+      "post_id": "2133404749919846454",
+      "author_id": "2062199293302444032",
+      "author_username": "Tsukemono_n",
       "atlas_index": 0,
       "tile_index": 3,
       "x": 8,
@@ -112,9 +112,9 @@
       "height": 800
     },
     {
-      "post_id": "2133235134304502171",
-      "author_id": "253580006",
-      "author_username": "Yin510",
+      "post_id": "2133362598544605670",
+      "author_id": "1244605580368416770",
+      "author_username": "Mabuchi_marble",
       "atlas_index": 0,
       "tile_index": 4,
       "x": 664,
@@ -123,12 +123,67 @@
       "height": 800
     },
     {
-      "post_id": "2133227049724887369",
-      "author_id": "1075904666477756417",
-      "author_username": "yumi_feino",
+      "post_id": "2133330408259674374",
+      "author_id": "2114282938976407552",
+      "author_username": "haineko_ashcat",
       "atlas_index": 0,
       "tile_index": 5,
       "x": 1320,
+      "y": 824,
+      "width": 640,
+      "height": 800
+    },
+    {
+      "post_id": "2133313723804852333",
+      "author_id": "2068105769145499648",
+      "author_username": "yat0i_vrchat",
+      "atlas_index": 1,
+      "tile_index": 0,
+      "x": 8,
+      "y": 8,
+      "width": 640,
+      "height": 800
+    },
+    {
+      "post_id": "2133245991306555609",
+      "author_id": "1983935646625624065",
+      "author_username": "tofu10f_vrc",
+      "atlas_index": 1,
+      "tile_index": 1,
+      "x": 664,
+      "y": 8,
+      "width": 640,
+      "height": 800
+    },
+    {
+      "post_id": "2133240961207779466",
+      "author_id": "1983935646625624065",
+      "author_username": "tofu10f_vrc",
+      "atlas_index": 1,
+      "tile_index": 2,
+      "x": 1320,
+      "y": 8,
+      "width": 640,
+      "height": 800
+    },
+    {
+      "post_id": "2133235134304502171",
+      "author_id": "253580006",
+      "author_username": "Yin510",
+      "atlas_index": 1,
+      "tile_index": 3,
+      "x": 8,
+      "y": 824,
+      "width": 640,
+      "height": 800
+    },
+    {
+      "post_id": "2133227049724887369",
+      "author_id": "1075904666477756417",
+      "author_username": "yumi_feino",
+      "atlas_index": 1,
+      "tile_index": 4,
+      "x": 664,
       "y": 824,
       "width": 640,
       "height": 800
@@ -138,9 +193,9 @@
       "author_id": "757180727662260226",
       "author_username": "syuutingbe",
       "atlas_index": 1,
-      "tile_index": 0,
-      "x": 8,
-      "y": 8,
+      "tile_index": 5,
+      "x": 1320,
+      "y": 824,
       "width": 640,
       "height": 800
     },
@@ -148,9 +203,9 @@
       "post_id": "2133214294112432366",
       "author_id": "1898159374130200576",
       "author_username": "VRCQD",
-      "atlas_index": 1,
-      "tile_index": 1,
-      "x": 664,
+      "atlas_index": 2,
+      "tile_index": 0,
+      "x": 8,
       "y": 8,
       "width": 640,
       "height": 800
@@ -159,9 +214,9 @@
       "post_id": "2133127406433210631",
       "author_id": "1857831857745965058",
       "author_username": "rara_vrchat",
-      "atlas_index": 1,
-      "tile_index": 2,
-      "x": 1320,
+      "atlas_index": 2,
+      "tile_index": 1,
+      "x": 664,
       "y": 8,
       "width": 640,
       "height": 800
@@ -170,10 +225,10 @@
       "post_id": "2132987164090941796",
       "author_id": "2095690474459889664",
       "author_username": "VRCHATAKAUNTO",
-      "atlas_index": 1,
-      "tile_index": 3,
-      "x": 8,
-      "y": 824,
+      "atlas_index": 2,
+      "tile_index": 2,
+      "x": 1320,
+      "y": 8,
       "width": 640,
       "height": 800
     },
@@ -181,9 +236,9 @@
       "post_id": "2132833308803481753",
       "author_id": "2086397135671750656",
       "author_username": "siyuuu_vrc",
-      "atlas_index": 1,
-      "tile_index": 4,
-      "x": 664,
+      "atlas_index": 2,
+      "tile_index": 3,
+      "x": 8,
       "y": 824,
       "width": 640,
       "height": 800
@@ -192,9 +247,9 @@
       "post_id": "2132268934007337297",
       "author_id": "2095690474459889664",
       "author_username": "VRCHATAKAUNTO",
-      "atlas_index": 1,
-      "tile_index": 5,
-      "x": 1320,
+      "atlas_index": 2,
+      "tile_index": 4,
+      "x": 664,
       "y": 824,
       "width": 640,
       "height": 800
@@ -204,9 +259,9 @@
       "author_id": "1983935646625624065",
       "author_username": "tofu10f_vrc",
       "atlas_index": 2,
-      "tile_index": 0,
-      "x": 8,
-      "y": 8,
+      "tile_index": 5,
+      "x": 1320,
+      "y": 824,
       "width": 640,
       "height": 800
     },
@@ -214,9 +269,9 @@
       "post_id": "2131927212211527748",
       "author_id": "1964360548184965120",
       "author_username": "VRCHAT_FoxABC",
-      "atlas_index": 2,
-      "tile_index": 1,
-      "x": 664,
+      "atlas_index": 3,
+      "tile_index": 0,
+      "x": 8,
       "y": 8,
       "width": 640,
       "height": 800
@@ -225,61 +280,6 @@
       "post_id": "2131761702391919051",
       "author_id": "757180727662260226",
       "author_username": "syuutingbe",
-      "atlas_index": 2,
-      "tile_index": 2,
-      "x": 1320,
-      "y": 8,
-      "width": 640,
-      "height": 800
-    },
-    {
-      "post_id": "2131761202191851610",
-      "author_id": "757180727662260226",
-      "author_username": "syuutingbe",
-      "atlas_index": 2,
-      "tile_index": 3,
-      "x": 8,
-      "y": 824,
-      "width": 640,
-      "height": 800
-    },
-    {
-      "post_id": "2131761072663314601",
-      "author_id": "757180727662260226",
-      "author_username": "syuutingbe",
-      "atlas_index": 2,
-      "tile_index": 4,
-      "x": 664,
-      "y": 824,
-      "width": 640,
-      "height": 800
-    },
-    {
-      "post_id": "2131565920342655302",
-      "author_id": "1506682823477903360",
-      "author_username": "snowy_LuvLuv",
-      "atlas_index": 2,
-      "tile_index": 5,
-      "x": 1320,
-      "y": 824,
-      "width": 640,
-      "height": 800
-    },
-    {
-      "post_id": "2130930218491899917",
-      "author_id": "1898159374130200576",
-      "author_username": "VRCQD",
-      "atlas_index": 3,
-      "tile_index": 0,
-      "x": 8,
-      "y": 8,
-      "width": 640,
-      "height": 800
-    },
-    {
-      "post_id": "2130785897746690069",
-      "author_id": "253580006",
-      "author_username": "Yin510",
       "atlas_index": 3,
       "tile_index": 1,
       "x": 664,
@@ -288,9 +288,9 @@
       "height": 800
     },
     {
-      "post_id": "2130784738025902565",
-      "author_id": "2086397135671750656",
-      "author_username": "siyuuu_vrc",
+      "post_id": "2131761202191851610",
+      "author_id": "757180727662260226",
+      "author_username": "syuutingbe",
       "atlas_index": 3,
       "tile_index": 2,
       "x": 1320,
@@ -299,9 +299,9 @@
       "height": 800
     },
     {
-      "post_id": "2130671984489243078",
-      "author_id": "1438520834805534721",
-      "author_username": "Puchiryuu_VRC",
+      "post_id": "2131761072663314601",
+      "author_id": "757180727662260226",
+      "author_username": "syuutingbe",
       "atlas_index": 3,
       "tile_index": 3,
       "x": 8,
@@ -310,9 +310,9 @@
       "height": 800
     },
     {
-      "post_id": "2130322187576123594",
-      "author_id": "1564992996113756161",
-      "author_username": "kudagithune",
+      "post_id": "2131565920342655302",
+      "author_id": "1506682823477903360",
+      "author_username": "snowy_LuvLuv",
       "atlas_index": 3,
       "tile_index": 4,
       "x": 664,
@@ -321,9 +321,9 @@
       "height": 800
     },
     {
-      "post_id": "2130191979879522748",
-      "author_id": "1733084347039879168",
-      "author_username": "RinTracy_VRC",
+      "post_id": "2130930218491899917",
+      "author_id": "1898159374130200576",
+      "author_username": "VRCQD",
       "atlas_index": 3,
       "tile_index": 5,
       "x": 1320,
