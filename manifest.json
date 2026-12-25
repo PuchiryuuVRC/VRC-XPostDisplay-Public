@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-24T22:44:24Z",
-  "cache_bust": "20261224_224418",
+  "version": "2026-12-25T22:44:24Z",
+  "cache_bust": "20261225_224416",
   "manifest_urls": {
-    "tsv": "https://PuchiryuuVRC.github.io/VRC-XPostDisplay-Public/manifest.tsv?v=20261224_224418",
-    "json": "https://PuchiryuuVRC.github.io/VRC-XPostDisplay-Public/manifest.json?v=20261224_224418"
+    "tsv": "https://PuchiryuuVRC.github.io/VRC-XPostDisplay-Public/manifest.tsv?v=20261225_224416",
+    "json": "https://PuchiryuuVRC.github.io/VRC-XPostDisplay-Public/manifest.json?v=20261225_224416"
   },
   "vrchat_url_policy": {
     "manifest_url": "inspector",
